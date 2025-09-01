@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emergency Service UI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-100">
+    <section class="header">
+      <div
+        class="w-full bg-white shadow flex items-center justify-between px-4 py-2"
+      >
+        <!-- Left Section -->
+        <div class="flex items-center gap-2">
+          <img
+            src="./assets/logo.png"
+            alt="Logo"
+            class="w-8 h-8 rounded-full"
+          />
+          <span class="text-green-700 font-semibold text-sm"
+            >Emergency<br />Service</span
+          >
+        </div>
+
+        <!-- Right Section -->
+        <div class="flex items-center gap-3">
+          <!-- Heart -->
+          <div
+            class="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-full"
+          >
+            <span id="hert" class="text-sm font-medium">0</span>
+            <span class="text-red-500">❤️</span>
+          </div>
+
+          <!-- Coin -->
+          <div
+            class="flex items-center gap-1 bg-green-50 px-2 py-1 rounded-full"
+          >
+            <span id="coin-count" class="text-sm font-medium">100</span>
+            <span class="text-yellow-500">🪙</span>
+          </div>
+
+          <!-- Button -->
+          <button
+            class="bg-green-600 hover:bg-green-700 text-white text-sm font-medium px-4 py-1 rounded-full"
+          >
+            2 Copy
+          </button>
+        </div>
+      </div>
+    </section>
+    <section>
+      <header
+        class="bg-gradient-to-r from-green-900 to-green-700 text-white py-6 text-center"
+      >
+        <div class="flex flex-col items-center">
+          <!-- Logo -->
+          <img
+            src="./assets/logo.png"
+            alt="Bangladesh Logo"
+            class="w-16 h-16 mb-3"
+          />
+
+          <!-- Title -->
+          <h1 class="text-xl md:text-2xl font-bold">
+            Emergency Service Directory
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-sm md:text-base mt-1">
+            Government Emergency Services at Your Fingertip – A Project by
+            <span class="font-semibold"
+              >Government of the People’s Republic of Bangladesh</span
+            >
+          </p>
+        </div>
+      </header>
+    </section>
+    <section>
+      <div class="flex m-auto justify-center">
+        <div
+          class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"
+        >
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span><i class="fa-solid fa-lightbulb"></i></span>
+
+                <button id="hert-ic" class="text-gray-400 hover:text-red-500">
+                  ♥
+                </button>
+              </div>
+              <span id="al-text" class="text-lg font-semibold"
+                >National Emergency Number</span
+              >
+              <p class="text-sm text-gray-500">National Emergency</p>
+              <p id="dail-num" class="text-3xl font-bold text-gray-800 mt-2">
+                999
+              </p>
+              <span class="px-2 py-1 text-xs rounded bg-gray-100">All</span>
+            </div>
+            <div class="flex justify-between items-center mt-4">
+              <div class="flex space-x-2">
+                <button
+                  id="copy-btn"
+                  class="px-[50%] py-1 bg-gray-200 rounded hover:bg-gray-300"
+                >
+                  Copy
+                </button>
+                <button
+                  id="call-btn"
+                  class="px-[50%] py-1 bg-green-500 text-white rounded hover:bg-green-600"
+                >
+                  Call
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-2xl shadow p-5 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span><i class="fa-solid fa-lightbulb"></i></span>
+
+                <button id="hert-ic" class="text-gray-400 hover:text-red-500">
+                  ♥
+                </button>
+              </div>
+              <span id="al-text" class="text-lg font-semibold"
+                >Police Helpline Number</span
+              >
+              <p class="text-sm text-gray-500">Police</p>
+              <p id="dail-num" class="text-3xl font-bold text-gray-800 mt-2">
+                999
+              </p>
+              <span class="px-2 py-1 text-xs rounded bg-gray-100">Police</span>
+            </div>
+            <div class="flex justify-between items-center mt-4">
+              <div class="flex space-x-2">
+                <button
+                  id="copy-btn"
+                  class="px-[50%] py-1 bg-gray-200 rounded hover:bg-gray-300"
+                >
+                  Copy
+                </button>
+                <button
+                  id="call-btn"
+                  class="px-[50%] py-1 bg-green-500 text-white rounded hover:bg-green-600"
+                >
+                  Call
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow p-5">
+          <div class="flex justify-between items-center mb-4">
+            <h2 class="text-lg font-semibold">Call History</h2>
+            <button class="text-sm text-red-500 hover:underline">Clear</button>
+          </div>
+          <ul class="space-y-3 text-sm">
+            <li class="flex justify-between border-b pb-2">
+              <span>Fire Service Number</span>
+              <span class="text-gray-500">11:36:58 AM</span>
+            </li>
+            <li class="flex justify-between border-b pb-2">
+              <span>National Emergency</span>
+              <span class="text-gray-500">11:36:58 AM</span>
+            </li>
+            <li class="flex justify-between border-b pb-2">
+              <span>Railway Helpline</span>
+              <span class="text-gray-500">11:36:58 AM</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- javascript -->
+    <script src="./index.js"></script>
+  </body>
+</html>
